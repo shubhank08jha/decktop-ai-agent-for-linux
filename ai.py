@@ -39,7 +39,7 @@ except ImportError:
     TTS_AVAILABLE = False
 
 # Google API Configuration
-GOOGLE_API_KEY = "AIzaSyBWPX2M_aKhOTUjApNwybl8O5TAqN57xRs"
+GOOGLE_API_KEY = "google api key"
 MODEL_NAME = "gemini-2.5-flash"
 
 # Memory storage (file next to this script)
